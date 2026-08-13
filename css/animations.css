@@ -1,0 +1,1602 @@
+/*=====================================================
+    ANIMATIONS.CSS
+    Part 1
+======================================================*/
+
+/*=========================
+Fade Animations
+=========================*/
+
+@keyframes fadeIn {
+
+    from{
+        opacity:0;
+    }
+
+    to{
+        opacity:1;
+    }
+
+}
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(60px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+@keyframes fadeDown{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(-60px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+@keyframes fadeLeft{
+
+    from{
+
+        opacity:0;
+
+        transform:translateX(-80px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateX(0);
+
+    }
+
+}
+
+@keyframes fadeRight{
+
+    from{
+
+        opacity:0;
+
+        transform:translateX(80px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateX(0);
+
+    }
+
+}
+
+/*=========================
+Scale Animations
+=========================*/
+
+@keyframes scaleUp{
+
+    from{
+
+        opacity:0;
+
+        transform:scale(.8);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:scale(1);
+
+    }
+
+}
+
+@keyframes zoomIn{
+
+    from{
+
+        opacity:0;
+
+        transform:scale(.5);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:scale(1);
+
+    }
+
+}
+
+/*=========================
+Floating
+=========================*/
+
+@keyframes floating{
+
+    0%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(-18px);
+
+    }
+
+    100%{
+
+        transform:translateY(0);
+
+    }
+
+}
+
+@keyframes floatingSlow{
+
+    0%{
+
+        transform:translateY(0) rotate(0);
+
+    }
+
+    50%{
+
+        transform:translateY(-30px) rotate(4deg);
+
+    }
+
+    100%{
+
+        transform:translateY(0) rotate(0);
+
+    }
+
+}
+
+@keyframes floatingRotate{
+
+    0%{
+
+        transform:translateY(0) rotate(0deg);
+
+    }
+
+    50%{
+
+        transform:translateY(-12px) rotate(8deg);
+
+    }
+
+    100%{
+
+        transform:translateY(0) rotate(0deg);
+
+    }
+
+}
+
+/*=========================
+Aurora Background
+=========================*/
+
+@keyframes aurora{
+
+    0%{
+
+        background-position:0% 50%;
+
+    }
+
+    50%{
+
+        background-position:100% 50%;
+
+    }
+
+    100%{
+
+        background-position:0% 50%;
+
+    }
+
+}
+
+.aurora-bg{
+
+    background-size:300% 300%;
+
+    animation:aurora 16s ease infinite;
+
+}
+
+/*=========================
+Gradient Animation
+=========================*/
+
+@keyframes gradient{
+
+    0%{
+
+        background-position:0%;
+
+    }
+
+    50%{
+
+        background-position:100%;
+
+    }
+
+    100%{
+
+        background-position:0%;
+
+    }
+
+}
+
+.gradient-text{
+
+    background:linear-gradient(
+        90deg,
+        var(--primary),
+        var(--secondary),
+        var(--accent)
+    );
+
+    background-size:300%;
+
+    animation:gradient 8s linear infinite;
+
+    -webkit-background-clip:text;
+
+    -webkit-text-fill-color:transparent;
+
+}
+
+/*=========================
+Blob Animation
+=========================*/
+
+@keyframes blob{
+
+    0%{
+
+        transform:translate(0,0) scale(1);
+
+    }
+
+    25%{
+
+        transform:translate(30px,-20px) scale(1.1);
+
+    }
+
+    50%{
+
+        transform:translate(0,-40px) scale(.95);
+
+    }
+
+    75%{
+
+        transform:translate(-25px,-10px) scale(1.05);
+
+    }
+
+    100%{
+
+        transform:translate(0,0) scale(1);
+
+    }
+
+}
+
+.blur-blue{
+
+    animation:blob 12s ease-in-out infinite;
+
+}
+
+.blur-purple{
+
+    animation:blob 16s ease-in-out infinite reverse;
+
+}
+
+.blur-pink{
+
+    animation:blob 20s ease-in-out infinite;
+
+}
+
+/*=========================
+Pulse
+=========================*/
+
+@keyframes pulse{
+
+    0%{
+
+        transform:scale(1);
+
+        box-shadow:0 0 0 0 rgba(59,130,246,.5);
+
+    }
+
+    70%{
+
+        transform:scale(1.05);
+
+        box-shadow:0 0 0 22px rgba(59,130,246,0);
+
+    }
+
+    100%{
+
+        transform:scale(1);
+
+        box-shadow:0 0 0 0 rgba(59,130,246,0);
+
+    }
+
+}
+
+/*=========================
+Glow
+=========================*/
+
+@keyframes glow{
+
+    0%{
+
+        box-shadow:
+        0 0 10px rgba(59,130,246,.25);
+
+    }
+
+    50%{
+
+        box-shadow:
+        0 0 35px rgba(59,130,246,.5);
+
+    }
+
+    100%{
+
+        box-shadow:
+        0 0 10px rgba(59,130,246,.25);
+
+    }
+
+}
+
+/*=========================
+Rotate
+=========================*/
+
+@keyframes rotate{
+
+    from{
+
+        transform:rotate(0);
+
+    }
+
+    to{
+
+        transform:rotate(360deg);
+
+    }
+
+}
+
+/*=========================
+Shimmer
+=========================*/
+
+@keyframes shimmer{
+
+    0%{
+
+        background-position:-400px;
+
+    }
+
+    100%{
+
+        background-position:400px;
+
+    }
+
+}
+
+/*=========================
+Glass Reflection
+=========================*/
+
+.glass::after{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    background:
+    linear-gradient(
+        120deg,
+        transparent,
+        rgba(255,255,255,.18),
+        transparent
+    );
+
+    transform:translateX(-120%);
+
+    transition:.8s;
+
+}
+
+.glass:hover::after{
+
+    transform:translateX(120%);
+
+}
+
+/*=========================
+Cursor Pulse
+=========================*/
+
+.cursor{
+
+    animation:pulse 2.5s infinite;
+
+}
+
+/*=========================
+Profile Animation
+=========================*/
+
+.profile-card{
+
+    animation:floating 6s ease-in-out infinite;
+
+}
+
+.glass-circle.one{
+
+    animation:floatingRotate 8s ease infinite;
+
+}
+
+.glass-circle.two{
+
+    animation:floatingSlow 12s ease infinite;
+
+}
+
+.glass-circle.three{
+
+    animation:floatingRotate 6s ease infinite reverse;
+
+}
+
+/*=========================
+Hero Content
+=========================*/
+
+.hero-left{
+
+    animation:fadeLeft .9s ease forwards;
+
+}
+
+.hero-right{
+
+    animation:fadeRight 1s ease forwards;
+
+}
+
+/*=========================
+Section Animation Helpers
+=========================*/
+
+.fade-up{
+
+    animation:fadeUp .8s ease forwards;
+
+}
+
+.fade-down{
+
+    animation:fadeDown .8s ease forwards;
+
+}
+
+.fade-left{
+
+    animation:fadeLeft .8s ease forwards;
+
+}
+
+.fade-right{
+
+    animation:fadeRight .8s ease forwards;
+
+}
+
+.zoom-in{
+
+    animation:zoomIn .7s ease forwards;
+
+}
+
+.scale-up{
+
+    animation:scaleUp .7s ease forwards;
+
+}
+
+/*=====================================================
+    ANIMATIONS.CSS
+    Part 2
+======================================================*/
+
+/*=========================
+Navigation Link Underline
+=========================*/
+
+.nav-links a{
+
+    position:relative;
+
+}
+
+.nav-links a::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+    bottom:-8px;
+
+    width:0;
+    height:2px;
+
+    background:linear-gradient(
+        90deg,
+        var(--primary),
+        var(--secondary)
+    );
+
+    transition:.35s ease;
+
+}
+
+.nav-links a:hover::after,
+.nav-links a.active::after{
+
+    width:100%;
+
+}
+
+/*=========================
+Buttons
+=========================*/
+
+.btn{
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.btn::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+    left:-120%;
+
+    width:80%;
+    height:100%;
+
+    background:linear-gradient(
+        120deg,
+        transparent,
+        rgba(255,255,255,.35),
+        transparent
+    );
+
+    transform:skewX(-25deg);
+
+}
+
+.btn:hover::before{
+
+    left:150%;
+
+    transition:.8s;
+
+}
+
+.btn:hover{
+
+    transform:translateY(-6px) scale(1.02);
+
+}
+
+/*=========================
+Icon Animation
+=========================*/
+
+.socials a i,
+.footer-social a i{
+
+    transition:.35s ease;
+
+}
+
+.socials a:hover i,
+.footer-social a:hover i{
+
+    transform:rotate(360deg) scale(1.15);
+
+}
+
+/*=========================
+Theme Button
+=========================*/
+
+#theme-toggle{
+
+    transition:.35s;
+
+}
+
+#theme-toggle:hover{
+
+    transform:rotate(180deg);
+
+}
+
+/*=========================
+Menu Button
+=========================*/
+
+.menu-btn{
+
+    transition:.35s;
+
+}
+
+.menu-btn:hover{
+
+    transform:rotate(90deg);
+
+}
+
+/*=========================
+Profile Image
+=========================*/
+
+.profile-card img{
+
+    transition:.5s ease;
+
+}
+
+.profile-card:hover img{
+
+    transform:scale(1.04);
+
+}
+
+/*=========================
+Profile Card
+=========================*/
+
+.profile-card{
+
+    transition:.45s ease;
+
+}
+
+.profile-card:hover{
+
+    transform:
+        translateY(-12px)
+        rotateX(4deg)
+        rotateY(-4deg);
+
+}
+
+/*=========================
+Info Cards
+=========================*/
+
+.info-card{
+
+    transition:
+        transform .35s,
+        box-shadow .35s,
+        border-color .35s;
+
+}
+
+.info-card:hover{
+
+    border-color:rgba(59,130,246,.45);
+
+}
+
+/*=========================
+Skill Cards
+=========================*/
+
+.skill-card{
+
+    transition:.4s ease;
+
+}
+
+.skill-card:hover{
+
+    border-color:rgba(59,130,246,.45);
+
+}
+
+.skill-card:hover i{
+
+    animation:floating .8s ease;
+
+}
+
+/*=========================
+Progress Bar
+=========================*/
+
+.progress span{
+
+    animation:gradient 6s linear infinite;
+
+    background-size:300%;
+
+}
+
+/*=========================
+Timeline Cards
+=========================*/
+
+.timeline .content{
+
+    transition:.35s ease;
+
+}
+
+.timeline .content:hover{
+
+    transform:translateY(-8px);
+
+}
+
+/*=========================
+Project Cards
+=========================*/
+
+.project-card{
+
+    transform-style:preserve-3d;
+
+    transition:
+        transform .45s,
+        box-shadow .45s;
+
+}
+
+.project-card:hover{
+
+    transform:
+        perspective(1200px)
+        rotateX(3deg)
+        rotateY(-3deg)
+        translateY(-14px);
+
+}
+
+.project-card img{
+
+    transition:
+        transform .6s ease,
+        filter .6s ease;
+
+}
+
+.project-card:hover img{
+
+    filter:brightness(1.08);
+
+}
+
+/*=========================
+Project Buttons
+=========================*/
+
+.buttons a{
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.buttons a::before{
+
+    content:"";
+
+    position:absolute;
+
+    left:-100%;
+    top:0;
+
+    width:100%;
+    height:100%;
+
+    background:rgba(255,255,255,.18);
+
+    transition:.45s;
+
+}
+
+.buttons a:hover::before{
+
+    left:100%;
+
+}
+
+/*=========================
+Project Tags
+=========================*/
+
+.tags span{
+
+    transition:.35s ease;
+
+}
+
+.tags span:hover{
+
+    transform:translateY(-4px);
+
+    background:var(--primary);
+
+    color:#fff;
+
+}
+
+/*=========================
+Certificate Cards
+=========================*/
+
+.certificate-card{
+
+    transition:.4s;
+
+}
+
+.certificate-card:hover{
+
+    transform:
+        translateY(-12px)
+        scale(1.03);
+
+}
+
+/*=========================
+Statistics
+=========================*/
+
+.stat{
+
+    transition:.35s;
+
+}
+
+.stat:hover{
+
+    transform:translateY(-10px);
+
+}
+
+.stat:hover h2{
+
+    color:var(--secondary);
+
+}
+
+/*=========================
+Contact Form
+=========================*/
+
+.contact-form input,
+.contact-form textarea{
+
+    transition:
+        border-color .3s,
+        transform .3s,
+        box-shadow .3s;
+
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus{
+
+    transform:translateY(-2px);
+
+}
+
+/*=========================
+Footer Icons
+=========================*/
+
+.footer-social a{
+
+    transition:.35s;
+
+}
+
+.footer-social a:hover{
+
+    transform:
+        translateY(-8px)
+        scale(1.08);
+
+}
+
+/*=========================
+Back To Top
+=========================*/
+
+.back-to-top{
+
+    transition:.35s ease;
+
+}
+
+.back-to-top:hover{
+
+    transform:
+        translateY(-6px)
+        scale(1.08);
+
+}
+
+/*=========================
+Image Hover
+=========================*/
+
+.about-image img{
+
+    transition:.5s;
+
+}
+
+.about-image:hover img{
+
+    transform:scale(1.03);
+
+}
+
+/*=========================
+Section Titles
+=========================*/
+
+.section-title h2{
+
+    transition:.35s;
+
+}
+
+.section-title:hover h2{
+
+    letter-spacing:1px;
+
+}
+
+/*=========================
+Floating Animation Helpers
+=========================*/
+
+.float{
+
+    animation:floating 6s ease-in-out infinite;
+
+}
+
+.float-slow{
+
+    animation:floatingSlow 10s ease-in-out infinite;
+
+}
+
+.float-fast{
+
+    animation:floatingRotate 4s ease-in-out infinite;
+
+}
+
+/*=========================
+Glow Helpers
+=========================*/
+
+.glow{
+
+    animation:glow 2.5s infinite;
+
+}
+
+.pulse{
+
+    animation:pulse 2s infinite;
+
+}
+
+/*=========================
+Delayed Animations
+=========================*/
+
+.delay-1{
+
+    animation-delay:.2s;
+
+}
+
+.delay-2{
+
+    animation-delay:.4s;
+
+}
+
+.delay-3{
+
+    animation-delay:.6s;
+
+}
+
+.delay-4{
+
+    animation-delay:.8s;
+
+}
+
+/*=====================================================
+    ANIMATIONS.CSS
+    Part 3
+======================================================*/
+
+/*=========================
+Page Loading
+=========================*/
+
+@keyframes loaderFade{
+
+    0%{
+
+        opacity:1;
+        visibility:visible;
+
+    }
+
+    100%{
+
+        opacity:0;
+        visibility:hidden;
+
+    }
+
+}
+
+.loader.hide{
+
+    animation:loaderFade .8s forwards;
+
+}
+
+/*=========================
+Logo Animation
+=========================*/
+
+@keyframes logoReveal{
+
+    0%{
+
+        opacity:0;
+        transform:scale(.6) rotate(-15deg);
+
+    }
+
+    100%{
+
+        opacity:1;
+        transform:scale(1) rotate(0);
+
+    }
+
+}
+
+.logo{
+
+    animation:logoReveal .9s ease;
+
+}
+
+/*=========================
+Typing Cursor
+=========================*/
+
+#typing::after{
+
+    content:"|";
+
+    margin-left:4px;
+
+    color:var(--primary);
+
+    animation:blink .7s infinite;
+
+}
+
+@keyframes blink{
+
+    50%{
+
+        opacity:0;
+
+    }
+
+}
+
+/*=========================
+Navbar
+=========================*/
+
+.header{
+
+    transition:
+        background .35s,
+        box-shadow .35s,
+        height .35s;
+
+}
+
+.header.scrolled{
+
+    background:rgba(5,8,22,.85);
+
+    box-shadow:0 10px 35px rgba(0,0,0,.25);
+
+}
+
+/*=========================
+Scroll Reveal
+=========================*/
+
+.reveal{
+
+    opacity:0;
+
+    transform:translateY(60px);
+
+    transition:1s ease;
+
+}
+
+.reveal.active{
+
+    opacity:1;
+
+    transform:translateY(0);
+
+}
+
+.reveal-left{
+
+    opacity:0;
+
+    transform:translateX(-80px);
+
+    transition:1s ease;
+
+}
+
+.reveal-left.active{
+
+    opacity:1;
+
+    transform:none;
+
+}
+
+.reveal-right{
+
+    opacity:0;
+
+    transform:translateX(80px);
+
+    transition:1s ease;
+
+}
+
+.reveal-right.active{
+
+    opacity:1;
+
+    transform:none;
+
+}
+
+.reveal-scale{
+
+    opacity:0;
+
+    transform:scale(.9);
+
+    transition:.9s ease;
+
+}
+
+.reveal-scale.active{
+
+    opacity:1;
+
+    transform:scale(1);
+
+}
+
+/*=========================
+Scroll Progress
+=========================*/
+
+#progress-bar{
+
+    transition:width .15s linear;
+
+}
+
+/*=========================
+Particles Layer
+=========================*/
+
+#particles-js{
+
+    animation:fadeIn 2s ease;
+
+}
+
+/*=========================
+Background Glow
+=========================*/
+
+@keyframes backgroundGlow{
+
+    0%{
+
+        filter:brightness(1);
+
+    }
+
+    50%{
+
+        filter:brightness(1.15);
+
+    }
+
+    100%{
+
+        filter:brightness(1);
+
+    }
+
+}
+
+.aurora-bg{
+
+    animation:
+        aurora 18s ease infinite,
+        backgroundGlow 8s ease infinite;
+
+}
+
+/*=========================
+Image Reveal
+=========================*/
+
+.image-reveal{
+
+    overflow:hidden;
+
+}
+
+.image-reveal img{
+
+    transform:scale(1.15);
+
+    transition:1.2s ease;
+
+}
+
+.image-reveal.active img{
+
+    transform:scale(1);
+
+}
+
+/*=========================
+Glass Hover
+=========================*/
+
+.glass{
+
+    transition:
+        backdrop-filter .35s,
+        transform .35s;
+
+}
+
+.glass:hover{
+
+    backdrop-filter:blur(28px);
+
+    transform:translateY(-5px);
+
+}
+
+/*=========================
+Button Press
+=========================*/
+
+.btn:active{
+
+    transform:scale(.96);
+
+}
+
+/*=========================
+Ripple Effect
+=========================*/
+
+.ripple{
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.ripple span{
+
+    position:absolute;
+
+    border-radius:50%;
+
+    transform:scale(0);
+
+    animation:ripple .6s linear;
+
+    background:rgba(255,255,255,.4);
+
+}
+
+@keyframes ripple{
+
+    to{
+
+        transform:scale(4);
+
+        opacity:0;
+
+    }
+
+}
+
+/*=========================
+Rotate Utilities
+=========================*/
+
+.rotate{
+
+    animation:rotate 10s linear infinite;
+
+}
+
+.rotate-slow{
+
+    animation:rotate 18s linear infinite;
+
+}
+
+/*=========================
+Bounce
+=========================*/
+
+@keyframes bounce{
+
+    0%,100%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(-12px);
+
+    }
+
+}
+
+.bounce{
+
+    animation:bounce 2s infinite;
+
+}
+
+/*=========================
+Shake
+=========================*/
+
+@keyframes shake{
+
+    0%,100%{
+
+        transform:translateX(0);
+
+    }
+
+    25%{
+
+        transform:translateX(-4px);
+
+    }
+
+    75%{
+
+        transform:translateX(4px);
+
+    }
+
+}
+
+.shake{
+
+    animation:shake .5s;
+
+}
+
+/*=========================
+Hero Decoration
+=========================*/
+
+.glass-circle{
+
+    will-change:transform;
+
+}
+
+/*=========================
+Performance
+=========================*/
+
+.project-card,
+.skill-card,
+.info-card,
+.certificate-card,
+.btn{
+
+    will-change:
+        transform,
+        opacity;
+
+}
+
+/*=========================
+Reduced Motion
+=========================*/
+
+@media (prefers-reduced-motion: reduce){
+
+    *,
+    *::before,
+    *::after{
+
+        animation:none !important;
+
+        transition:none !important;
+
+        scroll-behavior:auto !important;
+
+    }
+
+}
+
+/*=========================
+Animation Helpers
+=========================*/
+
+.animate{
+
+    animation-duration:.8s;
+
+    animation-fill-mode:both;
+
+}
+
+.animate.fast{
+
+    animation-duration:.45s;
+
+}
+
+.animate.slow{
+
+    animation-duration:1.5s;
+
+}
+
+.hidden{
+
+    opacity:0;
+
+}
+
+.visible{
+
+    opacity:1;
+
+}
+
+/*=========================
+END OF FILE
+=========================*/

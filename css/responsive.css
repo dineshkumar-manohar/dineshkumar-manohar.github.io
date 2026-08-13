@@ -1,0 +1,1243 @@
+/*====================================================
+    RESPONSIVE.CSS
+    Part 1
+====================================================*/
+
+/*====================================================
+    LARGE DESKTOPS (1600px+)
+====================================================*/
+
+@media (min-width:1600px){
+
+    :root{
+
+        --container:1450px;
+
+    }
+
+    .hero h1{
+
+        font-size:88px;
+
+    }
+
+    .hero h2{
+
+        font-size:42px;
+
+    }
+
+    .hero-description{
+
+        font-size:20px;
+
+        max-width:650px;
+
+    }
+
+    .profile-card{
+
+        width:520px;
+
+    }
+
+    .section{
+
+        padding:150px 0;
+
+    }
+
+}
+
+/*====================================================
+    DESKTOPS (1400px)
+====================================================*/
+
+@media (max-width:1400px){
+
+    :root{
+
+        --container:1180px;
+
+    }
+
+    .hero-container{
+
+        gap:60px;
+
+    }
+
+    .hero h1{
+
+        font-size:64px;
+
+    }
+
+    .profile-card{
+
+        width:400px;
+
+    }
+
+}
+
+/*====================================================
+    LAPTOPS (1200px)
+====================================================*/
+
+@media (max-width:1200px){
+
+    :root{
+
+        --container:1080px;
+
+    }
+
+    .hero{
+
+        padding-top:120px;
+
+    }
+
+    .hero-container{
+
+        gap:50px;
+
+    }
+
+    .hero h1{
+
+        font-size:58px;
+
+    }
+
+    .hero h2{
+
+        font-size:30px;
+
+    }
+
+    .about-grid{
+
+        grid-template-columns:360px 1fr;
+
+        gap:50px;
+
+    }
+
+    .profile-card{
+
+        width:360px;
+
+    }
+
+    .section-title h2{
+
+        font-size:38px;
+
+    }
+
+    .projects-grid{
+
+        grid-template-columns:
+            repeat(auto-fit,minmax(320px,1fr));
+
+    }
+
+}
+
+/*====================================================
+    SMALL LAPTOPS (1100px)
+====================================================*/
+
+@media (max-width:1100px){
+
+    .nav-links{
+
+        gap:25px;
+
+    }
+
+    .hero-description{
+
+        max-width:480px;
+
+    }
+
+    .about-content h3{
+
+        font-size:32px;
+
+    }
+
+    .timeline{
+
+        width:100%;
+
+    }
+
+}
+
+/*====================================================
+    TABLETS (992px)
+====================================================*/
+
+@media (max-width:992px){
+
+    .section{
+
+        padding:90px 0;
+
+    }
+
+    /* Navigation */
+
+    .menu-btn{
+
+        display:flex;
+
+        align-items:center;
+
+        justify-content:center;
+
+    }
+
+    .nav-links{
+
+        position:fixed;
+
+        top:80px;
+
+        right:-100%;
+
+        width:300px;
+
+        height:calc(100vh - 80px);
+
+        flex-direction:column;
+
+        justify-content:flex-start;
+
+        align-items:flex-start;
+
+        padding:40px 30px;
+
+        gap:28px;
+
+        background:rgba(5,8,22,.96);
+
+        backdrop-filter:blur(25px);
+
+        border-left:1px solid var(--border);
+
+        transition:.35s;
+
+        z-index:998;
+
+    }
+
+    .nav-links.active{
+
+        right:0;
+
+    }
+
+    .nav-links li{
+
+        width:100%;
+
+    }
+
+    .nav-links a{
+
+        display:block;
+
+        width:100%;
+
+        padding:12px 0;
+
+        font-size:18px;
+
+    }
+
+    /* Hero */
+
+    .hero{
+
+        min-height:auto;
+
+        padding:150px 0 80px;
+
+    }
+
+    .hero-container{
+
+        grid-template-columns:1fr;
+
+        text-align:center;
+
+    }
+
+    .hero-left{
+
+        order:2;
+
+    }
+
+    .hero-right{
+
+        order:1;
+
+    }
+
+    .hero-description{
+
+        margin-inline:auto;
+
+    }
+
+    .hero-buttons{
+
+        justify-content:center;
+
+        flex-wrap:wrap;
+
+    }
+
+    .socials{
+
+        justify-content:center;
+
+    }
+
+    .profile-card{
+
+        width:340px;
+
+        margin-bottom:40px;
+
+    }
+
+    /* About */
+
+    .about-grid{
+
+        grid-template-columns:1fr;
+
+        text-align:center;
+
+    }
+
+    .about-image{
+
+        max-width:380px;
+
+        margin:auto;
+
+    }
+
+    .about-cards{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+    .stats{
+
+        grid-template-columns:repeat(3,1fr);
+
+    }
+
+    /* Section Title */
+
+    .section-title{
+
+        margin-bottom:55px;
+
+    }
+
+    .section-title h2{
+
+        font-size:34px;
+
+    }
+
+}
+
+/*====================================================
+    TABLET LANDSCAPE (900px)
+====================================================*/
+
+@media (max-width:900px){
+
+    .projects-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .certificate-grid{
+
+        grid-template-columns:
+            repeat(auto-fit,minmax(200px,1fr));
+
+    }
+
+    .contact-form{
+
+        max-width:100%;
+
+    }
+
+}
+
+/*====================================================
+    COMMON UTILITIES
+====================================================*/
+
+@media (max-width:1200px){
+
+    .container{
+
+        width:min(94%,var(--container));
+
+    }
+
+    .blur-blue,
+    .blur-purple,
+    .blur-pink{
+
+        opacity:.6;
+
+    }
+
+    .glass-circle{
+
+        opacity:.8;
+
+    }
+
+}
+
+/*====================================================
+    RESPONSIVE.CSS
+    Part 2
+====================================================*/
+
+/*====================================================
+    TABLETS (768px)
+====================================================*/
+
+@media (max-width:768px){
+
+    html{
+
+        font-size:15px;
+
+    }
+
+    .section{
+
+        padding:80px 0;
+
+    }
+
+    /* Header */
+
+    .header{
+
+        height:70px;
+
+    }
+
+    .navbar{
+
+        height:70px;
+
+    }
+
+    .logo{
+
+        font-size:28px;
+
+    }
+
+    .nav-links{
+
+        top:70px;
+
+        width:260px;
+
+        height:calc(100vh - 70px);
+
+    }
+
+    /* Hero */
+
+    .hero{
+
+        padding:120px 0 70px;
+
+    }
+
+    .hero h1{
+
+        font-size:48px;
+
+    }
+
+    .hero h2{
+
+        font-size:26px;
+
+        min-height:40px;
+
+    }
+
+    .hero-description{
+
+        font-size:16px;
+
+    }
+
+    .hero-buttons{
+
+        flex-direction:column;
+
+        align-items:center;
+
+        gap:16px;
+
+    }
+
+    .hero-buttons .btn{
+
+        width:220px;
+
+    }
+
+    .profile-card{
+
+        width:300px;
+
+        padding:18px;
+
+    }
+
+    .socials{
+
+        gap:14px;
+
+    }
+
+    .socials a{
+
+        width:48px;
+
+        height:48px;
+
+    }
+
+    /* About */
+
+    .about-content h3{
+
+        font-size:30px;
+
+    }
+
+    .about-cards{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .stats{
+
+        grid-template-columns:1fr;
+
+        gap:18px;
+
+    }
+
+    /* Skills */
+
+    .skills-grid{
+
+        grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+
+        gap:20px;
+
+    }
+
+    .skill-card{
+
+        padding:28px;
+
+    }
+
+    /* Timeline */
+
+    .timeline::before{
+
+        left:22px;
+
+    }
+
+    .timeline-item{
+
+        width:100%;
+
+        left:0 !important;
+
+        padding-left:60px;
+
+        padding-right:10px;
+
+        text-align:left !important;
+
+    }
+
+    .timeline-item::before{
+
+        left:14px !important;
+
+        right:auto;
+
+    }
+
+    .timeline .content{
+
+        padding:24px;
+
+    }
+
+    /* Projects */
+
+    .projects-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .project-card img{
+
+        height:220px;
+
+    }
+
+    .project-content{
+
+        padding:24px;
+
+    }
+
+    .buttons{
+
+        flex-direction:column;
+
+    }
+
+    /* Certificates */
+
+    .certificate-grid{
+
+        grid-template-columns:repeat(2,1fr);
+
+        gap:18px;
+
+    }
+
+    /* Contact */
+
+    .contact-form{
+
+        gap:18px;
+
+    }
+
+    .contact-form input,
+
+    .contact-form textarea{
+
+        padding:16px;
+
+    }
+
+    /* Footer */
+
+    .footer-container h2{
+
+        font-size:28px;
+
+    }
+
+    .footer-social{
+
+        flex-wrap:wrap;
+
+    }
+
+}
+
+/*====================================================
+    LARGE PHONES (640px)
+====================================================*/
+
+@media (max-width:640px){
+
+    .container{
+
+        width:92%;
+
+    }
+
+    .hero h1{
+
+        font-size:42px;
+
+    }
+
+    .hero h2{
+
+        font-size:22px;
+
+    }
+
+    .section-title h2{
+
+        font-size:30px;
+
+    }
+
+    .about-image{
+
+        max-width:300px;
+
+    }
+
+    .profile-card{
+
+        width:270px;
+
+    }
+
+    .skill-card i{
+
+        font-size:42px;
+
+    }
+
+    .project-content h3{
+
+        font-size:24px;
+
+    }
+
+}
+
+/*====================================================
+    FLEXIBLE IMAGES
+====================================================*/
+
+@media (max-width:768px){
+
+    img{
+
+        max-width:100%;
+
+        height:auto;
+
+    }
+
+}
+
+/*====================================================
+    TOUCH DEVICES
+====================================================*/
+
+@media (hover:none){
+
+    .project-card:hover,
+
+    .skill-card:hover,
+
+    .info-card:hover,
+
+    .certificate-card:hover{
+
+        transform:none;
+
+    }
+
+    .btn:hover{
+
+        transform:none;
+
+    }
+
+    .socials a:hover,
+
+    .footer-social a:hover{
+
+        transform:none;
+
+    }
+
+}
+
+/*====================================================
+    BETTER SPACING
+====================================================*/
+
+@media (max-width:768px){
+
+    .mb-5{
+
+        margin-bottom:35px;
+
+    }
+
+    .mt-5{
+
+        margin-top:35px;
+
+    }
+
+    .section-title{
+
+        margin-bottom:45px;
+
+    }
+
+}
+
+/*====================================================
+    RESPONSIVE.CSS
+    Part 3
+====================================================*/
+
+/*====================================================
+    MOBILE DEVICES (576px)
+====================================================*/
+
+@media (max-width:576px){
+
+    html{
+
+        font-size:14px;
+
+    }
+
+    .container{
+
+        width:94%;
+
+    }
+
+    .section{
+
+        padding:70px 0;
+
+    }
+
+    /* Header */
+
+    .navbar{
+
+        height:65px;
+
+    }
+
+    .logo{
+
+        font-size:24px;
+
+    }
+
+    .nav-links{
+
+        width:100%;
+
+        right:-100%;
+
+        top:65px;
+
+        height:calc(100vh - 65px);
+
+        padding:30px 25px;
+
+    }
+
+    /* Hero */
+
+    .hero{
+
+        padding-top:110px;
+
+    }
+
+    .hero h1{
+
+        font-size:38px;
+
+        line-height:1.2;
+
+    }
+
+    .hero h2{
+
+        font-size:20px;
+
+    }
+
+    .hero-description{
+
+        font-size:15px;
+
+        line-height:1.8;
+
+    }
+
+    .hero-buttons{
+
+        width:100%;
+
+    }
+
+    .hero-buttons .btn{
+
+        width:100%;
+
+    }
+
+    .profile-card{
+
+        width:240px;
+
+        padding:15px;
+
+    }
+
+    .glass-circle{
+
+        display:none;
+
+    }
+
+    /* About */
+
+    .about-content h3{
+
+        font-size:26px;
+
+    }
+
+    .about-cards{
+
+        gap:15px;
+
+    }
+
+    .info-card{
+
+        padding:22px;
+
+    }
+
+    .stats{
+
+        grid-template-columns:1fr;
+
+    }
+
+    /* Skills */
+
+    .skills-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .skill-card{
+
+        padding:24px;
+
+    }
+
+    /* Timeline */
+
+    .timeline::before{
+
+        left:18px;
+
+    }
+
+    .timeline-item{
+
+        padding-left:50px;
+
+    }
+
+    .timeline-item::before{
+
+        width:14px;
+
+        height:14px;
+
+        left:12px !important;
+
+    }
+
+    /* Projects */
+
+    .project-card img{
+
+        height:190px;
+
+    }
+
+    .project-content{
+
+        padding:20px;
+
+    }
+
+    .project-content h3{
+
+        font-size:22px;
+
+    }
+
+    .buttons{
+
+        gap:12px;
+
+    }
+
+    /* Certificates */
+
+    .certificate-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    /* Contact */
+
+    .contact-form button{
+
+        width:100%;
+
+        justify-content:center;
+
+    }
+
+    /* Footer */
+
+    .footer-social{
+
+        gap:12px;
+
+    }
+
+    .footer-social a{
+
+        width:46px;
+
+        height:46px;
+
+    }
+
+    /* Cursor */
+
+    .cursor,
+    .cursor-blur{
+
+        display:none;
+
+    }
+
+}
+
+/*====================================================
+    EXTRA SMALL DEVICES (400px)
+====================================================*/
+
+@media (max-width:400px){
+
+    .hero h1{
+
+        font-size:32px;
+
+    }
+
+    .hero h2{
+
+        font-size:18px;
+
+    }
+
+    .section-title h2{
+
+        font-size:24px;
+
+    }
+
+    .profile-card{
+
+        width:210px;
+
+    }
+
+    .project-card img{
+
+        height:170px;
+
+    }
+
+}
+
+/*====================================================
+    LANDSCAPE PHONES
+====================================================*/
+
+@media (max-height:500px) and (orientation:landscape){
+
+    .hero{
+
+        min-height:auto;
+
+        padding:120px 0 70px;
+
+    }
+
+    .nav-links{
+
+        overflow-y:auto;
+
+    }
+
+}
+
+/*====================================================
+    LARGE TOUCH DEVICES
+====================================================*/
+
+@media (pointer:coarse){
+
+    .btn{
+
+        min-height:48px;
+
+    }
+
+    .socials a,
+
+    .footer-social a{
+
+        min-width:48px;
+
+        min-height:48px;
+
+    }
+
+}
+
+/*====================================================
+    HIGH RESOLUTION SCREENS
+====================================================*/
+
+@media (-webkit-min-device-pixel-ratio:2),
+       (min-resolution:192dpi){
+
+    img{
+
+        image-rendering:auto;
+
+    }
+
+}
+
+/*====================================================
+    PRINT MODE
+====================================================*/
+
+@media print{
+
+    .header,
+    .footer-social,
+    .back-to-top,
+    #particles-js,
+    .cursor,
+    .cursor-blur{
+
+        display:none !important;
+
+    }
+
+    body{
+
+        background:#fff;
+
+        color:#000;
+
+    }
+
+    .section{
+
+        page-break-inside:avoid;
+
+    }
+
+}
+
+/*====================================================
+    RESPONSIVE UTILITIES
+====================================================*/
+
+.hide-mobile{
+
+    display:block;
+
+}
+
+.show-mobile{
+
+    display:none;
+
+}
+
+@media(max-width:768px){
+
+    .hide-mobile{
+
+        display:none !important;
+
+    }
+
+    .show-mobile{
+
+        display:block !important;
+
+    }
+
+}
+
+/*====================================================
+    SAFE AREA (iPhone Notch Support)
+====================================================*/
+
+body{
+
+    padding-left:env(safe-area-inset-left);
+
+    padding-right:env(safe-area-inset-right);
+
+    padding-bottom:env(safe-area-inset-bottom);
+
+}
+
+/*====================================================
+    END OF RESPONSIVE.CSS
+====================================================*/
